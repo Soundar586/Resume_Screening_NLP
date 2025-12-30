@@ -193,6 +193,20 @@ if st.button("🔍 Analyze & Rank Resumes"):
                 st.metric("Match Score", f"{res['score']} %")
                 st.markdown('</div>', unsafe_allow_html=True)
 
+            # Add green progress bar for visual ranking percentage (only if score > 0)
+            if res['score'] > 0:
+                progress_bar = st.progress(int(res['score']))
+                st.markdown("""
+                <style>
+                .stProgress > div > div > div > div {
+                    background-color: #00ff00 !important;
+                }
+                .stProgress > div > div > div {
+                    background-color: #f0f0f0 !important;
+                }
+                </style>
+                """, unsafe_allow_html=True)
+
             col1, col2 = st.columns(2)
 
             with col1:
