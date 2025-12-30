@@ -1,0 +1,16 @@
+Name: Arjun Sharma
+
+Profile:
+NLP Engineer with strong expertise in Python, Machine Learning,
+and Natural Language Processing.
+
+Technical Skills:
+Python, NLP, Artificial Intelligence,
+SQL, MySQL, Git, Docker, Data Science, Deep Learning
+
+Experience:
+Developed NLP-based resume screening and text similarity systems
+using TF-IDF and cosine similarity.
+
+Tools:
+Python, Scikit-learn, NLTK, Git, Docker

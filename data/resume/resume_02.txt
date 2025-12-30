@@ -1,0 +1,14 @@
+Name: Suresh Kumar
+
+Profile:
+Frontend developer with interest in building user interfaces
+and responsive web applications.
+
+Technical Skills:
+HTML, CSS, JavaScript, React, UI/UX Design
+
+Experience:
+Developed web applications and landing pages.
+
+Tools:
+HTML, CSS, JavaScript, Figma

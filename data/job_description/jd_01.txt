@@ -1,0 +1,14 @@
+Job Title: NLP Engineer (Entry Level)
+
+Job Description:
+We are looking for a candidate with strong programming skills
+in Python and experience in Machine Learning and NLP.
+
+Required Skills:
+Python, Machine Learning, NLP, SQL, Docker, Git
+
+Good to Have:
+Deep Learning, TensorFlow, Data Science, Machine Learning
+
+Responsibilities:
+Develop NLP-based applications and assist in automation tasks.
